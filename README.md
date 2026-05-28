@@ -6,8 +6,5 @@ Technical interests include game technologies, AI-assisted development tools, an
 
 Currently exploring Go and modern backend systems.
 
-Core areas:
-- C++
-- Simulation Software
-- Robotics
-- Interactive Simulation & Prototyping (Godot, Unreal Engine)
+Languages & tools: C++, Python, Go (learning), Godot, Lua, Unreal Engine
+I treat programming languages as tools — including ones I haven't used yet.
