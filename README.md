@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sergey Chernov
 
-<!--
-**Sergey-K-Chernov/Sergey-K-Chernov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer with background in simulation, robotics, real-time systems, and interactive software.
 
-Here are some ideas to get you started:
+Technical interests include game technologies, AI-assisted development tools, and systems programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring Go and modern backend systems.
+
+Core areas:
+- C++
+- Simulation Software
+- Robotics
+- Interactive Simulation & Prototyping (Godot, Unreal Engine)
